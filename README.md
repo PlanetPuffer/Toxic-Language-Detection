@@ -59,7 +59,7 @@ The notebook was run with the following versions, and `torchtext.legacy` require
 
 Place the Kaggle CSV files in the repository root and open `LSTM_model.ipynb`, then run all cells. The GloVe vectors are downloaded on first use into `.vector_cache/`, which is gitignored.
 
-## Files
+## Project structure
 
 ```
 LSTM_model.ipynb   data cleaning, model, training and evaluation
